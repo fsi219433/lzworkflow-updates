@@ -1,7 +1,7 @@
 {
-  "version": "LZ-W6.1-20261211",
-  "note": "同步12-03彩票机出票瞬态假值重试、12-10营收核销实收口径（Mac版已验证），授权与示例数据不变",
-  "size": 2181274,
-  "sha256": "03795e92e86953434326c3ce0d37802d54f35378829d8b10fd4ea0b152c9d365",
-  "sig": "67d6e78b631ff123034b0d42cbaee4781837406fc1096b92746480a0cfebefa6"
+  "version": "LZ-W6.2-20261217",
+  "note": "鲸舰登录改为本地token缓存+自动续期（/basic/account/refresh/token），绕过登录图形验证码风控；mac与windows同步",
+  "size": 2233733,
+  "sha256": "62c21649bdfcac285dd052f744e91cd8c7b9218eeee17bfb774a7e932d626b35",
+  "sig": "72bc4181a02cdd3796fddd4b0b5553aa3c3d7f29934a935ba940f976a5e60bd6"
 }
