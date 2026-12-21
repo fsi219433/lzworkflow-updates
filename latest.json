@@ -1,7 +1,7 @@
 {
-  "version": "LZ-W6.5-20261221",
-  "note": "鲸舰登录全自动优先(token缓存→refresh→自动密码登录每日限2次)，失败才走门店设置的手动验证码入口；mac/windows同步",
-  "size": 2243647,
-  "sha256": "7654e5336392af70d2df6b756abe3fbe4acd8bba55201b0a07271884cd46f313",
-  "sig": "7dbbef52dc928cd9c9f0f9c9ee557bd1712d0e81523b99d712447c4c92999886"
+  "version": "LZ-W6.6-20261221",
+  "note": "修复更新随机跳版6.3/6.4/6.5且失败：包体只认清单版本tag不回退main，每个源下完先验SHA不符即弃；解决CDN多版本混缓存",
+  "size": 2244299,
+  "sha256": "364f396bebfd8fd9635047b9f1cd495f8fee0a1cf12e354c0ceb0ffbf4f4a0aa",
+  "sig": "e24e96e5051048b5e41624a3cfcb636e8ef12ca7488cb845acdd24b71e096a44"
 }
