@@ -1,7 +1,7 @@
 {
-  "version": "LZ-W6.3-20261221",
-  "note": "鲸舰防风控(缓存锁/401自愈/验证码两步,修Windows缺os与fcntl);快报日终实收口径;第三方兑换666与退货剔除;公仔积分;鲸舰余额账;宠物改名与20元兜底",
-  "size": 2241774,
-  "sha256": "d48c8b3a4d157f4342a7901a152db045a7088e613e7fcf3a03e187ad543bdd34",
-  "sig": "561f1a8a05eb0cbb28cfe4cf3c8e5a911ec90c6e0fc524a5cbafb09bccb4c5dc"
+  "version": "LZ-W6.4-20261221",
+  "note": "Windows增加鲸舰验证码登录入口(取验证码/提交4位码)，解决token缓存失效后业绩快报无法登录；无需再找管理员",
+  "size": 2242707,
+  "sha256": "25f4ba2896d0440a008de77f95eb7ce188bcd41fcb314a06f5764f9ae02f507e",
+  "sig": "2cb604ee49ffeba845f19390fa4526d9414cae2538a8082f8e3f06a354eb834f"
 }
