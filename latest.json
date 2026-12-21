@@ -1,7 +1,7 @@
 {
-  "version": "LZ-W6.2-20261217",
-  "note": "鲸舰登录改为本地token缓存+自动续期（/basic/account/refresh/token），绕过登录图形验证码风控；mac与windows同步",
-  "size": 2233733,
-  "sha256": "62c21649bdfcac285dd052f744e91cd8c7b9218eeee17bfb774a7e932d626b35",
-  "sig": "72bc4181a02cdd3796fddd4b0b5553aa3c3d7f29934a935ba940f976a5e60bd6"
+  "version": "LZ-W6.3-20261221",
+  "note": "鲸舰防风控(缓存锁/401自愈/验证码两步,修Windows缺os与fcntl);快报日终实收口径;第三方兑换666与退货剔除;公仔积分;鲸舰余额账;宠物改名与20元兜底",
+  "size": 2241774,
+  "sha256": "d48c8b3a4d157f4342a7901a152db045a7088e613e7fcf3a03e187ad543bdd34",
+  "sig": "561f1a8a05eb0cbb28cfe4cf3c8e5a911ec90c6e0fc524a5cbafb09bccb4c5dc"
 }
