@@ -1,7 +1,7 @@
 {
-  "version": "LZ-W6.4-20261221",
-  "note": "Windows增加鲸舰验证码登录入口(取验证码/提交4位码)，解决token缓存失效后业绩快报无法登录；无需再找管理员",
-  "size": 2242707,
-  "sha256": "25f4ba2896d0440a008de77f95eb7ce188bcd41fcb314a06f5764f9ae02f507e",
-  "sig": "2cb604ee49ffeba845f19390fa4526d9414cae2538a8082f8e3f06a354eb834f"
+  "version": "LZ-W6.5-20261221",
+  "note": "鲸舰登录全自动优先(token缓存→refresh→自动密码登录每日限2次)，失败才走门店设置的手动验证码入口；mac/windows同步",
+  "size": 2243647,
+  "sha256": "7654e5336392af70d2df6b756abe3fbe4acd8bba55201b0a07271884cd46f313",
+  "sig": "7dbbef52dc928cd9c9f0f9c9ee557bd1712d0e81523b99d712447c4c92999886"
 }
