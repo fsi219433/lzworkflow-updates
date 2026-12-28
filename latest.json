@@ -1,7 +1,7 @@
 {
-  "version": "LZ-W7.7-20261228",
-  "note": "修复_with_scheme对已有scheme的URL未清洗空白/全角空格/BOM导致的芸苔URL control characters与鲸舰登录HTTP404；替换手填密码误导提示",
-  "size": 2247631,
-  "sha256": "ca35572c4c7180e6218e9ee3a7c3cc0b1e0c37257bf5d2e464ec2794624c36bc",
-  "sig": "24f187509c0b6ade8faa2a407c6a51c34bb0a4f568859e9897881c010f24b5ee"
+  "version": "LZ-W7.8-20261228",
+  "note": "天河城专用版后台地址内置固定(杜绝旧配置污染导致URL控制字符与鲸舰登录404)，失败日志打完整URL",
+  "size": 2247580,
+  "sha256": "ab738b80d231a8b7f954435f71c34b34694018d3c0849d000f66efb78cd61945",
+  "sig": "9a638d83444e3afa4fc4f19a610df4a48a9a0a61f5adf963a17972010141ad97"
 }
