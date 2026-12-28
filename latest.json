@@ -1,7 +1,7 @@
 {
-  "version": "LZ-W6.6-20261221",
-  "note": "修复更新随机跳版6.3/6.4/6.5且失败：包体只认清单版本tag不回退main，每个源下完先验SHA不符即弃；解决CDN多版本混缓存",
-  "size": 2244299,
-  "sha256": "364f396bebfd8fd9635047b9f1cd495f8fee0a1cf12e354c0ceb0ffbf4f4a0aa",
-  "sig": "e24e96e5051048b5e41624a3cfcb636e8ef12ca7488cb845acdd24b71e096a44"
+  "version": "LZ-W6.7-20261228",
+  "note": "42P宠物机礼品乌龟→鱼（Mac/Windows同步，后台无鱼档案暂沿用原单价，后台建档后自动切真价）",
+  "size": 2244304,
+  "sha256": "66ed79f5f6be21fed1cae31a476bf4e1ed17302163897e3b218a416dd5067442",
+  "sig": "5e76f7df0c30a4c7bf0d225122f36fa9d3a211b82ebe441cc68241dea49bd6fa"
 }
