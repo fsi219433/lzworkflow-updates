@@ -1,7 +1,7 @@
 {
-  "version": "LZ-W7.6-20261228",
-  "note": "修复jj_auto_login/jj_login_with_code/jj_prepare_captcha三处jj_post参数错位(自动登录TypeError崩溃)；无token请求不拼Authorization；yt_base无scheme自动补https://www.rapa.vip；移除F12人工指引",
-  "size": 2247426,
-  "sha256": "9ed08aa80318fce871d5c31abc14af7b24d4bde2857fad5b722c54df02390bf4",
-  "sig": "fe1ebd3c0565e52eccdf355a3ae7baaa067e97e5474dea96e9d2bf973684f4e5"
+  "version": "LZ-W7.7-20261228",
+  "note": "修复_with_scheme对已有scheme的URL未清洗空白/全角空格/BOM导致的芸苔URL control characters与鲸舰登录HTTP404；替换手填密码误导提示",
+  "size": 2247631,
+  "sha256": "ca35572c4c7180e6218e9ee3a7c3cc0b1e0c37257bf5d2e464ec2794624c36bc",
+  "sig": "24f187509c0b6ade8faa2a407c6a51c34bb0a4f568859e9897881c010f24b5ee"
 }
