@@ -1,7 +1,7 @@
 {
-  "version": "LZ-W6.7-20261228",
-  "note": "42P宠物机礼品乌龟→鱼（Mac/Windows同步，后台无鱼档案暂沿用原单价，后台建档后自动切真价）",
-  "size": 2244304,
-  "sha256": "66ed79f5f6be21fed1cae31a476bf4e1ed17302163897e3b218a416dd5067442",
-  "sig": "5e76f7df0c30a4c7bf0d225122f36fa9d3a211b82ebe441cc68241dea49bd6fa"
+  "version": "LZ-W6.8-20261228",
+  "note": "42P鱼进价校准：普通9cm小鱼1-3元暂按2.0元（原误沿用乌龟5.6875），Mac/Windows同步",
+  "size": 2244280,
+  "sha256": "5e73d7b296f70edcd7d36fc8daa793bfcfb928666e978f3d21b0723293da1d64",
+  "sig": "4a597d5292a75a17473160e7f20effa6233af359c1c3078544878ff56d221ae4"
 }
