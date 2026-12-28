@@ -1,7 +1,7 @@
 {
-  "version": "LZ-W7.0-20261228",
-  "note": "天河城专用版：移除演示锁（月度授权码替代准入门槛）、自定义门店拆分、账号密码机器绑定加密落盘、鲸舰全自动登录+20分钟冷却自愈免验证码",
-  "size": 2247443,
-  "sha256": "0a3d4eb1d328607fc116d85ed38beda0171abf226fbe528d3e7ee28c630e2229",
-  "sig": "c17caffd1aabb744845b67a43c8acaa2ea23efe03d9b7e295840e27cbf989e2e"
+  "version": "LZ-W7.1-20261228",
+  "note": "鲸舰token缓存来源明确化：支持管理员私发加密token种子首次导入（不进公开包），之后refresh续期免验证码",
+  "size": 2248415,
+  "sha256": "c6d324949944a615ac5c240d339975f8531e381e85789e8c818f78efc3f2fd62",
+  "sig": "653a4feb6595c3fc1e8ad95785bd5b28ec5e1b5c9946cc165a9d8a3f444b5e59"
 }
